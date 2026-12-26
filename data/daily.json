@@ -2,7 +2,7 @@
   "schema_version": "t04-daily-store-v1",
   "signal_id": "github-repos-created-daily",
   "record_timezone": "Asia/Seoul",
-  "generated_at": "2026-12-25T06:47:57.845Z",
+  "generated_at": "2026-12-26T06:29:15.266Z",
   "rows": [
     {
       "record_id": "github-repos-created-daily:2026-08-28",
@@ -3165,6 +3165,34 @@
         "incomplete_results": false,
         "target_date_kst": "2026-12-24",
         "created_range": "2026-12-24T00:00:00+09:00 .. 2026-12-24T23:59:59+09:00",
+        "rate_limit_remaining": 9
+      }
+    },
+    {
+      "record_id": "github-repos-created-daily:2026-12-26",
+      "signal_id": "github-repos-created-daily",
+      "record_date": "2026-12-26",
+      "normalized_value": 317708,
+      "unit": "개",
+      "first_fetched_at": "2026-12-26T06:29:14.917Z",
+      "last_fetched_at": "2026-12-26T06:29:14.917Z",
+      "update_count": 1,
+      "reading": {
+        "signal_id": "github-repos-created-daily",
+        "normalized_value": 317708,
+        "unit": "개",
+        "source_name": "GitHub REST API — 저장소 검색",
+        "source_url": "https://api.github.com/search/repositories?q=created%3A2026-12-25T00%3A00%3A00%2B09%3A00..2026-12-25T23%3A59%3A59%2B09%3A00&per_page=1",
+        "source_time": "2026-12-25T14:59:59.000Z",
+        "fetched_at": "2026-12-26T06:29:14.917Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-26"
+      },
+      "raw_excerpt": {
+        "total_count": 317708,
+        "incomplete_results": false,
+        "target_date_kst": "2026-12-25",
+        "created_range": "2026-12-25T00:00:00+09:00 .. 2026-12-25T23:59:59+09:00",
         "rate_limit_remaining": 9
       }
     }
